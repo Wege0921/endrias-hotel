@@ -38,7 +38,7 @@ export default function Header({ onNavClick }: HeaderProps) {
       <nav className="navbar">
         <div className="nav-container">
           <div className="logo">
-            <h1>Holiday Hotel</h1>
+            <h1>Endrias Hotel</h1>
           </div>
           <ul className={`nav-menu ${isMenuOpen ? 'active' : ''}`}>
             <li><a href="#home" className="nav-link" onClick={(e) => { e.preventDefault(); handleNavClick('#home'); }}>Home</a></li>
