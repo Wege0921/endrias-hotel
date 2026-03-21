@@ -13,32 +13,32 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Holiday Hotel - Best Hotel in Addis Ababa, Ethiopia",
+  title: "Endrias Hotel - Best Hotel in Addis Ababa, Ethiopia",
   description: "Luxury hotel in Addis Ababa, Ethiopia since 1986. Premium accommodation, restaurant, and dining experience with extensive menu featuring Ethiopian and international cuisine.",
-  keywords: "Holiday Hotel, Addis Ababa, Ethiopia, luxury hotel, restaurant, dining, Ethiopian cuisine, hotel accommodation, premium hospitality",
-  authors: [{ name: "Holiday Hotel" }],
+  keywords: "Endrias Hotel, Addis Ababa, Ethiopia, luxury hotel, restaurant, dining, Ethiopian cuisine, hotel accommodation, premium hospitality",
+  authors: [{ name: "Endrias Hotel" }],
   creator: "Habkal",
-  publisher: "Holiday Hotel",
+  publisher: "Endrias Hotel",
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://holidayhotel.et'),
+  metadataBase: new URL('https://endriashotel.et'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
-    title: "Holiday Hotel - Best Hotel in Addis Ababa, Ethiopia",
+    title: "Endrias Hotel - Best Hotel in Addis Ababa, Ethiopia",
     description: "Luxury hotel in Addis Ababa, Ethiopia since 1986. Premium accommodation, restaurant, and dining experience.",
-    url: 'https://holidayhotel.et',
-    siteName: 'Holiday Hotel',
+    url: 'https://endriashotel.et',
+    siteName: 'Endrias Hotel',
     images: [
       {
         url: '/Holiday-Cover.jpg',
         width: 1200,
         height: 630,
-        alt: 'Holiday Hotel Addis Ababa',
+        alt: 'Endrias Hotel Addis Ababa',
       },
     ],
     locale: 'en_US',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Holiday Hotel - Best Hotel in Addis Ababa, Ethiopia',
+    title: 'Endrias Hotel - Best Hotel in Addis Ababa, Ethiopia',
     description: 'Luxury hotel in Addis Ababa, Ethiopia since 1986. Premium accommodation, restaurant, and dining experience.',
     images: ['/Holiday-Cover.jpg'],
   },

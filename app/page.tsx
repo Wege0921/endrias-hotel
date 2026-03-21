@@ -28,28 +28,28 @@ export default function Home() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "Hotel",
-    "name": "Holiday Hotel",
-    "description": "Best Hotel in Addis Ababa, Ethiopia Since 1986. Premium accommodation, restaurant, and dining experience.",
+    "name": "Endrias Hotel",
+    "description": "Best Hotel in Ethiopia Since 2022. Premium accommodation, restaurant, and dining experience.",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Haile Gebre Selassie Avenue",
-      "addressLocality": "Addis Ababa",
+      "streetAddress": "Soddo",
+      "addressLocality": "Wolaita Soddo",
       "addressCountry": "Ethiopia"
     },
     "telephone": "+251116612627",
-    "email": "holidayhoteladdis@gmail.com",
-    "url": "https://holidayhotel.et",
+    "email": "endriashotel@gmail.com",
+    "url": "https://endriashotel.et",
     "foundingDate": "1986",
     "servesCuisine": ["Ethiopian", "International", "Indian", "Italian"],
     "priceRange": "$$",
     "aggregateRating": {
       "@type": "AggregateRating",
-      "ratingValue": "4.5",
+      "ratingValue": "4.8",
       "reviewCount": "150"
     },
     "sameAs": [
-      "https://www.facebook.com/holidayhotel",
-      "https://www.instagram.com/holidayhotel"
+      "https://www.facebook.com/endriashotel",
+      "https://www.instagram.com/endriashotel"
     ]
   };
 

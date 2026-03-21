@@ -31,7 +31,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="footer-bottom">
-          <p>&copy; {new Date().getFullYear()} Holiday Hotel – All Rights Reserved</p>
+          <p>&copy; {new Date().getFullYear()} Endrias Hotel – All Rights Reserved</p>
           <p>Developed by <a href={developerInfo.url} target="_blank" rel="noopener noreferrer" className="developer-link">{developerInfo.name}</a></p>
         </div>
       </div>

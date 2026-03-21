@@ -1,8 +1,19 @@
+'use client';
+
+import { useState } from 'react';
 import { paymentData, telegramLink } from '../data/payment-data';
 
 export default function PaymentSection() {
-  const copyToClipboard = (text: string) => {
-    navigator.clipboard.writeText(text);
+  const [copiedAccount, setCopiedAccount] = useState<string | null>(null);
+
+  const copyToClipboard = async (text: string, bankName: string) => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopiedAccount(bankName);
+      setTimeout(() => setCopiedAccount(null), 2000);
+    } catch (err) {
+      console.error('Failed to copy:', err);
+    }
   };
 
   return (
@@ -28,7 +39,7 @@ export default function PaymentSection() {
                         <span className="account-number">{bank.accountNumber}</span>
                         <button 
                           className="copy-btn" 
-                          onClick={() => copyToClipboard(bank.accountNumber)}
+                          onClick={() => copyToClipboard(bank.accountNumber, bank.name)}
                         >
                           <i className="fas fa-copy"></i>
                         </button>
@@ -49,6 +60,14 @@ export default function PaymentSection() {
           </div>
         </div>
       </section>
+      
+      {/* Copy Notification Toast */}
+      {copiedAccount && (
+        <div className="copy-notification">
+          <i className="fas fa-check-circle"></i>
+          <span>{copiedAccount} account number copied!</span>
+        </div>
+      )}
       
       {/* Receipt Attachment Section */}
       <section className="receipt-section-wrapper">

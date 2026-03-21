@@ -130,6 +130,23 @@ export default function MenuSection({ onNavClick }: MenuSectionProps) {
     );
   };
 
+  const handleBackClick = () => {
+    //setActiveMenu(null);
+    //setActiveFoodMenu(null);
+    //setActiveAlcoholicMenu(null);
+    // Only scroll to menu categories, don't close menus
+    setTimeout(() => {
+      const menuSection = document.querySelector('.menu-categories');
+      if (menuSection) {
+        const offsetTop = (menuSection as HTMLElement).offsetTop - 80;
+        window.scrollTo({
+          top: offsetTop,
+          behavior: 'smooth'
+        });
+      }
+    }, 100);
+  };
+
   const renderMenuList = (category: string, menuData: any) => {
     if (!menuData[category]) return null;
     
@@ -140,6 +157,7 @@ export default function MenuSection({ onNavClick }: MenuSectionProps) {
         activeFoodMenu={activeFoodMenu}
         activeMenu={activeMenu}
         renderMenuItem={renderMenuItem}
+        onBackClick={handleBackClick}
       />
     );
   };

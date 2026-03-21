@@ -6,6 +6,7 @@ interface MenuListProps {
   activeFoodMenu: string | null;
   activeMenu: string | null;
   renderMenuItem: (item: MenuItem, index: number, category: string) => React.ReactElement;
+  onBackClick?: () => void;
 }
 
 export default function MenuList({ 
@@ -13,7 +14,8 @@ export default function MenuList({
   menuData, 
   activeFoodMenu, 
   activeMenu, 
-  renderMenuItem 
+  renderMenuItem,
+  onBackClick
 }: MenuListProps) {
   if (!menuData[category]) return null;
 
@@ -23,7 +25,19 @@ export default function MenuList({
 
   return (
     <div className="menu-list">
-      <h3>{menuData[category].title}</h3>
+      <div className="menu-list-header">
+        {onBackClick && (
+          <button 
+            className="back-btn" 
+            onClick={onBackClick}
+            title="Back to main menu"
+          >
+            <i className="fas fa-arrow-left"></i>
+            Back
+          </button>
+        )}
+        <h3>{menuData[category].title}</h3>
+      </div>
       <div className="menu-items">
         {menuData[category].items.map((item: MenuItem, index: number) => 
           renderMenuItem(item, index, category)

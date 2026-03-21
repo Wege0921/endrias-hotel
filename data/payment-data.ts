@@ -8,28 +8,28 @@ export interface BankInfo {
 export const paymentData: BankInfo[] = [
   {
     name: "CBE",
-    accountName: "Holiday Hotel PVT.LTD.CO",
+    accountName: "Endrias Hotel",
     accountNumber: "1000157421895",
     qrCodeUrl: "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=1000157421895"
   },
   {
     name: "Abyssinia Bank",
-    accountName: "Holiday Hotel PVT.LTD.CO",
+    accountName: "Endrias Hotel",
     accountNumber: "36949333",
     qrCodeUrl: "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=36949333"
   },
   {
     name: "Wogagen Bank",
-    accountName: "Holiday Hotel PVT.LTD.CO",
+    accountName: "Endrias Hotel",
     accountNumber: "5000998877665",
     qrCodeUrl: "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=5000998877665"
   },
   {
     name: "Anbessa Bank",
-    accountName: "Holiday Hotel PVT.LTD.CO",
+    accountName: "Endrias Hotel",
     accountNumber: "00100000070",
     qrCodeUrl: "https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=00100000070"
   }
 ];
 
-export const telegramLink = "https://t.me/holiday_12345";
+export const telegramLink = "https://t.me/kala12349";

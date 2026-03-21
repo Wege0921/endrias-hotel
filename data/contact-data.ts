@@ -11,9 +11,9 @@ export interface SocialLink {
 }
 
 export const contactData: ContactInfo = {
-  address: "Haile Gebre Selassie Avenue, Addis Ababa",
+  address: "Wolita Soddo, Soddo",
   phone: "+251116612627",
-  email: "holidayhoteladdis@gmail.com"
+  email: "endriashotel@gmail.com"
 };
 
 export const socialLinks: SocialLink[] = [
@@ -40,6 +40,6 @@ export const socialLinks: SocialLink[] = [
 ];
 
 export const developerInfo = {
-  name: "Habkal",
+  name: "HabKal",
   url: "https://habkal.com/"
 };
