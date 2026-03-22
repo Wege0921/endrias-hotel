@@ -156,6 +156,7 @@ export default function MenuSection({ onNavClick }: MenuSectionProps) {
         menuData={menuData}
         activeFoodMenu={activeFoodMenu}
         activeMenu={activeMenu}
+        activeAlcoholicMenu={activeAlcoholicMenu}
         renderMenuItem={renderMenuItem}
         onBackClick={handleBackClick}
       />

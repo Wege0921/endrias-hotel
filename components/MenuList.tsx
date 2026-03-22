@@ -5,6 +5,7 @@ interface MenuListProps {
   menuData: any;
   activeFoodMenu: string | null;
   activeMenu: string | null;
+  activeAlcoholicMenu: string | null;
   renderMenuItem: (item: MenuItem, index: number, category: string) => React.ReactElement;
   onBackClick?: () => void;
 }
@@ -14,12 +15,13 @@ export default function MenuList({
   menuData, 
   activeFoodMenu, 
   activeMenu, 
+  activeAlcoholicMenu,
   renderMenuItem,
   onBackClick
 }: MenuListProps) {
   if (!menuData[category]) return null;
 
-  const isVisible = activeFoodMenu === category || activeMenu === category;
+  const isVisible = activeFoodMenu === category || activeMenu === category || activeAlcoholicMenu === category;
 
   if (!isVisible) return null;
 
